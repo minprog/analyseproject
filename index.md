@@ -1,9 +1,9 @@
 # Studiewijzer Analyseproject
 
-**Periode**: maandag 5 januari 2025 -- vrijdag 30 januari 2025  
-**Eindpresentaties**: vrijdag 30 januari 2025 10:00--12:00
+**Periode**: maandag 4 januari 2027 -- vrijdag 29 januari 2027  
+**Eindpresentaties**: vrijdag 29 januari 2027 10:00--15:00
 
-Studenten doen een **individueel project** waarin zij een **dataset analyseren**, een **notebook** maken en een **poster** om inzichten te presenteren en te verdedigen.
+Studenten doen een **individueel project** waarin zij een **dataset analyseren**, een **notebook** maken, en over hun eigen data leren te presenteren en te **verdedigen**.
 
 ![](analyseproject-doelen.png)
 
@@ -25,7 +25,6 @@ Over het algemeen zul je één aanspreekpunt hebben voor je project. Als je grot
 
 - Voortgang met statistiek en Pandas
 - Keuze dataset voor het project
-- Voortgang project op elke maandag
 - Welke vragen gesteld, hulp gevraagd
 - Voortgang project op tijdens de bespreking op vrijdag
 - Hoe project is aangepast op basis van inzicht
@@ -35,7 +34,12 @@ Daarnaast kunnen docenten en assistenten tijdens alle geroosterde werkgroepen he
 
 ## Procesboek
 
-In een "procesboek" moet elke student dagelijks per uur aangeven waar aan is gewerkt. Ook moeten beslissingen over de inrichting van het project worden beschreven. Het procesboek wordt gebruikt in de beoordeling en kan als bron dienen voor het verslag.
+Tijdens het project houdt je een procesboek bij. Deze bestaat uit twee onderdelen: 
+
+- In jouw eigen versie van het weekoverzicht houdt je per dagdeel bij wanneer je wat aan het project doet. 
+- Je houdt een lijst bij van de feedback die jij ontvangt van docenten of medestudenten tijdens het project. Elk stuk feedback gaat gepaard met hoe je deze hebt verwerkt, of waarom je dat niet hebt gedaan. 
+
+Het procesboek is een verplicht onderdeel van het project, en is dus deel van de beoordeling. 
 
 ## Beoordeling
 
@@ -128,7 +132,7 @@ Als het misgaat met een eis uit de kolom "Voor een voldoende eindcijfer" beteken
 
 Dit is best streng, want het vak duurt precies 20 werkdagen en niet langer.
 
-1. De Pandas-notebook en de toetsjes van statistiek moeten **uiterlijk op de 3e maandag** helemaal afgerond zijn, anders kun je niet door met het vak. Dit is belangrijk voorbereidend werk voor het project en omdat het project dan nog maar ruim een week duurt, is dit een harde deadline.
+1. De Pandas-notebook en de toetsjes van statistiek moeten **uiterlijk op de 3e woensdag** helemaal afgerond zijn, anders kun je niet door met het vak. Dit is belangrijk voorbereidend werk voor het project en omdat het project dan nog maar ruim een week duurt, is dit een harde deadline.
 
 2. **Elke week** moet je een update insturen van jouw voortgang voor het project. Dit is een Jupyter Notebook die je steeds weer aanvult en uitbreidt. De deadline is steeds op donderdagmiddag (niet avond) zodat je docent zich kan voorbereiden. Afhankelijk van je situatie kan hier een keer een uitzondering voor gemaakt worden, mits je wel je voortgang komt verdedigen op de vrijdag-sessie en actief contact opneemt met je begeleider.
 
