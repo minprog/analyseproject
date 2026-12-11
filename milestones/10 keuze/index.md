@@ -20,19 +20,22 @@ In dit project ga je de belangrijkste stappen van een EDA doorlopen.
 
 ## Keuze dataset
 
-Het internet staat vol met datasets, vaak direct toegankelijk, soms via een zogenaamde Application Programming Interface. Dat laatste  betekent dat de betreffende data alleen via software opgevraagd kan worden; hiervoor moet je dus een stukje (Python-)code schrijven, maar vaak is de code kant-en-klaar op internet te vinden. Sommige datasets kun je gewoon zo downloaden.
+Tijdens het eerste werkcollege verdelen wij de datasets zodanig dat iedere student een unieke dataset heeft. Hiervoor hebben wij ons best gedaan om een gevarieerde lijst aan datasets voor te bereiden. 
 
-Welke dataset je gebruikt wordt alleen beperkt door jouw verbeelding: levert een gerichte zoekactie (bijvoorbeeld naar datasets van het CBS, aandelenkoersen, sportuitslagen of Twitter/X-berichten) niets op, maak dan gebruik van gespecialiseerde zoekmachines zoals kaggle.com, research.google.com of dateno.io.
+Iedereen kiest een top X aan datasets, hopelijk kunnen wij iedereen blijmaken met een onderwerp wat hen aanspreekt. Iedere dataset is anders, maar voor nu is het belangrijkste dat je een dataset kiest met een onderwerp dat jouw aanspreekt. Vervolgens kan je voor de datasets die interesse opwekken wel even spieken wat die daadwerkelijk bevatten. 
 
-Let op: je zult gedurende dit vak met deze dataset werken en ruilen van dataset is niet toegestaan (tenzij om dringende redenen, dit ter beoordeling van de docent die je begeleidt). Kies dus zorgvuldig!
+[Datasets page. ](datasets/index.md)
 
-**Opdracht 1a** --- Omschrijf in minimaal 500 woorden waarom je deze dataset gekozen hebt, waar je die gevonden hebt en hoe de data in elkaar zit (zonder daarbij in te gaan op de inhoud van de data). Wat zijn de belangrijkste kolommen in de dataset? Hoe groot is de dataset (met andere woorden: hoeveel rijen zijn er)? Hoe compleet is de dataset (hoeveel missing values zijn er? En misschien wel de belangrijkste vraag: is bij het samenstellen van de dataset een sampling-methode gebruikt en zoja: welke?
+
+**Opdracht 1a** --- Omschrijf in minimaal 500 woorden waarom je deze dataset gekozen hebt, waar deze vandaan komt en hoe de data in elkaar zit (zonder daarbij in te gaan op de inhoud van de data). Wat zijn de belangrijkste kolommen in de dataset? Hoe groot is de dataset (met andere woorden: hoeveel rijen zijn er)? Hoe compleet is de dataset (hoeveel missing values zijn er?) En misschien wel de belangrijkste vraag: is bij het samenstellen van de dataset een sampling-methode gebruikt en zoja: welke?
 
 Dit zijn heel veel vragen, die expres niet mooi geordend zijn. Jij moet dit netjes ordenen in je notebook, zodat je alle vragen overzichtelijk en in een logische structuur beantwoordt.
 
 Als onderdeel van deze vraag moet je de dataset inladen in je Notebook met hulp van Pandas. Zorg dat er een cel is waar je de dataset inlaadt in een dataframe. Vraag aan het eind van de cel de "head" (eerste paar regels) van de dataset op zodat deze wordt getoond (`df.head()`).
 
 ## Onderzoeksvraag
+
+**Let op!**: Met deze opdracht gaan we woensdag tijdens het werkcollege aan de slag. 
 
 Normaal bepaal je eerst je onderzoeksvraag en zoek je daar een geschikte dataset bij, maar vanwege de beperkte tijd doen we het in dit vak andersom. Zorg dat je onderzoeksvraag relevant is en niet te groot. De vraag moet natuurlijk opgelost kunnen worden met data-analyse, en niet een groot onderzoek waarbij je ook nog mensen moet interviewen, eindeloos papers lezen, enzovoort.
 

@@ -26,7 +26,7 @@ Na de analyse hierboven weet je veel over in ieder geval de belangrijkste variab
 
 De simpelste verbanden kun je uitdrukken door middel van een lineaire formule of een polynomiaal. 
 
-Ook voor de samenhang van variabelen zijn visualisaties van belang: als twee variabelen samenhangen kan je vaak met een simpele scatterplot zien of de samenhang lineair is of van een hogere orde.
+Ook voor de samenhang van variabelen zijn visualisaties van belang: als twee variabelen samenhangen kan je vaak met een simpele **scatterplot** zien of de samenhang lineair is of van een hogere orde.
 
 **Opdracht 2b** Schrijf een tekst van minimaal 300 woorden waarin je vijf combinaties van variabelen analyseert. Voor elke combinatie beschrijf je het volgende:
 

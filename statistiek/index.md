@@ -17,17 +17,18 @@ Na het volgen van de cursus van Dr. Stat verwachten we dat je deze technieken en
 - Scheefheid
 - Transformaties
 - Correlatie
+- Regressieanalyse
 
 Toets jezelf met de oefeningen.
 
-## Toetsje 1
+## Toets 1: Woensdag 6 Januari
 
-Onderwerp: meten, tabellen, centrummaten en spreidingsmaten
+Onderwerp: meten, tabellen, centrummaten en spreidingsmaten 
 
-Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je het voldoende uitlegt dan haal je dit toetsje. Om het vak te halen moet je het toetsje gehaald hebben. Als het nodig is krijg je een tweede kans.
+Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je het voldoende uitlegt dan haal je dit toetsje. Om het vak te halen moet je het toetsje gehaald hebben. Als het nodig is krijg je een tweede kans op de volgende Woensdag.
 
-## Toetsje 2
+## Toets 2: Woensdag 13 Januari
 
-Onderwerp: scheefheid, transformaties en correlatie
+Onderwerp: scheefheid, transformaties, correlatie en regressieanalyse
 
-Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je het voldoende uitlegt dan haal je dit toetsje. Om het vak te halen moet je het toetsje gehaald hebben. Als het nodig is krijg je een tweede kans.
+Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je het voldoende uitlegt dan haal je dit toetsje. Om het vak te halen moet je het toetsje gehaald hebben. Als het nodig is krijg je een tweede kans op de volgende Woensdag.
