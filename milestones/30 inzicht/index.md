@@ -1,18 +1,41 @@
-# Milestone 3: extra data en beantwoording van de onderzoeksvraag
+# Milestone 3: verfijning van het verhaal
 
 > Let op! Werk voor deze opdracht door met de Notebook die je bij de vorige milestone gemaakt hebt. Maak een nieuw kopje voor "Aanvullende data inladen" en "Beantwoording onderzoeksvraag" en behandel de volgende onderdelen.
 
-## Aanvullende datasets
+Als je dataset grondig geanalyseerd hebt en de data heeft geen geheimen meer voor je, dan ben je nog niet klaar. 4 minuten blijft tevens een korte tijd om te presenteren, dus het gaat om kwaliteit over kwantiteit. Dit betekent dat het verhaal wat jij wilt vertellen aan de hand van jouw data haar fijn uitgewerkt moet worden. 
 
-Als je dataset grondig geanalyseerd hebt en de data heeft geen geheimen meer voor je, dan ben je nog niet klaar. Het kan zijn dat de dataset die je hebt gevonden precies die gegevens bevat die je nodig hebt, maar waarschijnlijk is het niet. Hoogstwaarschijnlijk moet je op zoek naar aanvullende of vergelijkbare datasets; in het gunstigste geval ben je al "klaar", maar ook dan geldt dat andere relevante datasets de validiteit en de betrouwbaarheid van je dataset kunnen vergroten.
+## Belangrijkste Grafieken
 
-**Opdracht 3a** Zoek 3 datasets die een aanvulling kunnen zijn op je gekozen dataset. Omschrijf in 200 woorden per dataset wat de meerwaarde van de dataset is, hoe je die het best kunt combineren met je "hoofd"-dataset, of juist waarom dat niet mogelijk/wenselijk is.
+Vorige week hebben je data gevisualiseerd. Hiermee heb je ongetwijfeld meer figuren gemaakt dan je in de laatste presetatie kan gebruiken. 
 
-## Ontbrekende data
+**opdracht 3a** Kies de figuren die jij het belangrijkst vindt voor jouw verhaal (max XXX.). Beschrijf in 400 woorden waarom deze figuren het belangrijkst zijn. Welk verhaal vertellen deze figuren? In welke zin werken ze samen om jou vraag te beantwoorden? Op welke manier kunnen deze figuren nog duidelijker jou verhaal onderbouwen?
 
-Zeker als je datasets gaat combineren, merk je dat er ontbrekende waarden zijn in de data. Eén reden is dat de ene dataset vaak niet precies dezelfde kolommen en rijen bevat als de andere. In de Pandas-module heb je al kort kennis gemaakt met methoden om "missing values" te markeren. Het weglaten van missing values is vaak de makkelijkste manier om daar mee om te gaan, maar het invullen van missing values, het zogenaamde *imputeren* is een kunst op zich.
 
-**Opdracht 3b** Geef in minimaal 800 woorden van minimaal vijf variabelen met zulke missing values aan hoe je daar het beste mee om kunt gaan. Denk hierbij na over de manier waarop de data gebruikt en gecombineerd kan worden. Vraag ook advies aan je docenten.
+## Aanvullende informatie
+
+Het kan zijn dat de dataset die je hebt gevonden precies die gegevens bevat die je nodig hebt, maar waarschijnlijk is het niet. Je moet bij data onderzoeken bijna altijd op zoek naar aanvullende informatie om de validiteit en de betrouwbaarheid van je dataset te vergroten. Kies van de volgende opdrachten 2 die het beste bij jou dataset passen. 
+
+**Opdracht 3b - 1**: Aanvullende datasets <br>
+Je kan het verhaal wat jouw data verteld onderbouwen, of juist in twijfel trekken, door deze te vergelijken met gelijksoortige data uit een andere dataset. 
+
+Zoek 2 datasets die een aanvulling kunnen zijn op je gekozen dataset. Omschrijf in 400 woorden per dataset wat de meerwaarde van de dataset is, hoe je die het best kunt combineren met je "hoofd"-dataset, of juist waarom dat niet mogelijk/wenselijk is.
+Let hierbij op het volgende:
+- Welke rijen on kolommen komen er overeen?
+- Is er een groot verschil in datatype, bronlocatie of opnamemoment?
+- Als je deze datasets samenvoegt, ontstaan er dan veel missingvalues?
+- Kan je deze missing values weglaten, of beter invullen? (zogenaamd *imputeren*)
+- Wat is de toegevoegde waarde? <br>
+
+**Opdracht 3b - 2**: Informatie uit het vakgebied <br>
+Datasets zijn vaak gemaakt voor een bepaald vakgebied, of over een specifiek onderwerp. Hier door kan het soms zijn dat je dieper een onderwerp in moet duiken, voordat je écht begrijpt wat jouw resultaten betekenen. 
+
+Zoek 3 betrouwbare bronnen die jou begrip over jouw dataset vergroten. Dit mag bijvoorbeeld in de vorm van een paper, een artikel of een andere betrouwbare bron. Geef per bron in 300 woorden wat je geleerd hebt en hoe dit helpt met het beantwoorden van jou onderzoeksvraag. 
+
+**Opdracht 3b -3**: Historische context <br>
+Veel datasets zijn afgezet tegen, of gemeten in bepaalde tijdsperioden. Hierdoor kan het mogelijk zijn om een bepaald patroon in jouw data te onderbouwen (als het in een bepaald jaar meer regent groeien planten beter), of kan je een eigenaardigheid verklaren (Een nationale feestdag, een politiek gebeurtenis, het uitbreken van een oorlog). 
+
+Zoek 3 betrouwbare bronnen die een patroon, uitbijter of eigenaardigheid in jouw data mogelijk verklaren. Dit kan bijvoorbeeld in de vorm van een nieuwsartikel, een betrouwbare website die data verwerkt weergeeft, of een andere dataset. Beschrijf in 300 woorden per bron hoe deze bron relateerd aan jou data, en hoe dit jou verhaal onderbouwt. 
+
 
 ## Een voorlopig antwoord
 

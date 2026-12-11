@@ -27,13 +27,15 @@ Iedereen kiest een top X aan datasets, hopelijk kunnen wij iedereen blijmaken me
 [Datasets page. ](datasets/index.md)
 
 
-**Opdracht 1a** --- Omschrijf in minimaal 500 woorden waarom je deze dataset gekozen hebt, waar je die gevonden hebt en hoe de data in elkaar zit (zonder daarbij in te gaan op de inhoud van de data). Wat zijn de belangrijkste kolommen in de dataset? Hoe groot is de dataset (met andere woorden: hoeveel rijen zijn er)? Hoe compleet is de dataset (hoeveel missing values zijn er? En misschien wel de belangrijkste vraag: is bij het samenstellen van de dataset een sampling-methode gebruikt en zoja: welke?
+**Opdracht 1a** --- Omschrijf in minimaal 500 woorden waarom je deze dataset gekozen hebt, waar deze vandaan komt en hoe de data in elkaar zit (zonder daarbij in te gaan op de inhoud van de data). Wat zijn de belangrijkste kolommen in de dataset? Hoe groot is de dataset (met andere woorden: hoeveel rijen zijn er)? Hoe compleet is de dataset (hoeveel missing values zijn er?) En misschien wel de belangrijkste vraag: is bij het samenstellen van de dataset een sampling-methode gebruikt en zoja: welke?
 
 Dit zijn heel veel vragen, die expres niet mooi geordend zijn. Jij moet dit netjes ordenen in je notebook, zodat je alle vragen overzichtelijk en in een logische structuur beantwoordt.
 
 Als onderdeel van deze vraag moet je de dataset inladen in je Notebook met hulp van Pandas. Zorg dat er een cel is waar je de dataset inlaadt in een dataframe. Vraag aan het eind van de cel de "head" (eerste paar regels) van de dataset op zodat deze wordt getoond (`df.head()`).
 
 ## Onderzoeksvraag
+
+**Let op!**: Met deze opdracht gaan we woensdag tijdens het werkcollege aan de slag. 
 
 Normaal bepaal je eerst je onderzoeksvraag en zoek je daar een geschikte dataset bij, maar vanwege de beperkte tijd doen we het in dit vak andersom. Zorg dat je onderzoeksvraag relevant is en niet te groot. De vraag moet natuurlijk opgelost kunnen worden met data-analyse, en niet een groot onderzoek waarbij je ook nog mensen moet interviewen, eindeloos papers lezen, enzovoort.
 
