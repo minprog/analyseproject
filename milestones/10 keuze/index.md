@@ -20,12 +20,7 @@ In dit project ga je de belangrijkste stappen van een EDA doorlopen.
 
 ## Keuze dataset
 
-Tijdens het eerste werkcollege verdelen wij de datasets zodanig dat iedere student een unieke dataset heeft. Hiervoor hebben wij ons best gedaan om een gevarieerde lijst aan datasets voor te bereiden. 
-
-Iedereen kiest een top X aan datasets, hopelijk kunnen wij iedereen blijmaken met een onderwerp wat hen aanspreekt. Iedere dataset is anders, maar voor nu is het belangrijkste dat je een dataset kiest met een onderwerp dat jouw aanspreekt. Vervolgens kan je voor de datasets die interesse opwekken wel even spieken wat die daadwerkelijk bevatten. 
-
-[Datasets page. ](datasets/index.md)
-
+Tijdens het eerste werkcollege verdelen wij de datasets zodanig dat iedere student een unieke dataset heeft. Tijdens de eerste werkcolleges doe je vervolgens een aantal opdrachten die in delen de volgende vraag al beantwoorden. 
 
 **Opdracht 1a** --- Omschrijf in minimaal 500 woorden waarom je deze dataset gekozen hebt, waar deze vandaan komt en hoe de data in elkaar zit (zonder daarbij in te gaan op de inhoud van de data). Wat zijn de belangrijkste kolommen in de dataset? Hoe groot is de dataset (met andere woorden: hoeveel rijen zijn er)? Hoe compleet is de dataset (hoeveel missing values zijn er?) En misschien wel de belangrijkste vraag: is bij het samenstellen van de dataset een sampling-methode gebruikt en zoja: welke?
 

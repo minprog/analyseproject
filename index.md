@@ -32,14 +32,14 @@ Over het algemeen zul je één aanspreekpunt hebben voor je project. Als je grot
 
 Daarnaast kunnen docenten en assistenten tijdens alle geroosterde werkgroepen helpen met alle opdrachten en vragen.
 
-## Procesboek
+## Logboek
 
-Tijdens het project houdt je een procesboek bij. Deze bestaat uit twee onderdelen: 
+Tijdens het project houdt je een logboek bij. Deze bestaat uit twee onderdelen: 
 
 - In jouw eigen versie van het weekoverzicht houdt je per dagdeel bij wanneer je wat aan het project doet. 
 - Je houdt een lijst bij van de feedback die jij ontvangt van docenten of medestudenten tijdens het project. Elk stuk feedback gaat gepaard met hoe je deze hebt verwerkt, of waarom je dat niet hebt gedaan. 
 
-Het procesboek is een verplicht onderdeel van het project, en is dus deel van de beoordeling. 
+Het logboek is een verplicht onderdeel van het project, en is dus deel van de beoordeling. 
 
 ## Beoordeling
 
@@ -91,7 +91,7 @@ Voor een voldoende eindcijfer (6) moet je aan een aantal minimumeisen voldoen. Z
 - goede uitleg van beperkingen dataset in verslag
 - nette statistische analyse
 - notebook is reproduceerbaar
-- poster is begrijpelijk
+- presentatie is duidelijk
 
 </div>
 <div class="col">
@@ -110,15 +110,15 @@ Voor een voldoende eindcijfer (6) moet je aan een aantal minimumeisen voldoen. Z
 <div class="col">
 **Voor een voldoende eindcijfer**
 
-- procesboek compleet en geloofwaardig
-- twee feedbackrondes benut en aantoonbaar verwerkt
+- logboek compleet en geloofwaardig
+- feedbackrondes benut en aantoonbaar verwerkt
 - consequente deelname aan activiteiten
 
 </div>
 <div class="col">
 **Groeipunten (tot 0,5 punt erbij)**
 
-- expliciet uitgewerkte procesverslag met uitleg van iteratief werken
+- expliciet uitgewerkte logboek met uitleg van iteratief werken
 - peer feedback gegeven op hoog niveau
 - sterke reflecties in het verslag
 </div>
@@ -132,7 +132,7 @@ Als het misgaat met een eis uit de kolom "Voor een voldoende eindcijfer" beteken
 
 Dit is best streng, want het vak duurt precies 20 werkdagen en niet langer.
 
-1. De Pandas-notebook en de toetsjes van statistiek moeten **uiterlijk op de 3e woensdag** helemaal afgerond zijn, anders kun je niet door met het vak. Dit is belangrijk voorbereidend werk voor het project en omdat het project dan nog maar ruim een week duurt, is dit een harde deadline.
+1. De Pandas-notebook en de toetsjes van statistiek moeten **uiterlijk op de 3e maandag** helemaal afgerond zijn, anders kun je niet door met het vak. Dit is belangrijk voorbereidend werk voor het project en omdat het project dan nog maar ruim een week duurt, is dit een harde deadline.
 
 2. **Elke week** moet je een update insturen van jouw voortgang voor het project. Dit is een Jupyter Notebook die je steeds weer aanvult en uitbreidt. De deadline is steeds op donderdagmiddag (niet avond) zodat je docent zich kan voorbereiden. Afhankelijk van je situatie kan hier een keer een uitzondering voor gemaakt worden, mits je wel je voortgang komt verdedigen op de vrijdag-sessie en actief contact opneemt met je begeleider.
 
@@ -149,48 +149,38 @@ Bijeenkomsten met specifieke activiteiten zijn sowieso verplicht. Alle bijeenkom
 ### Week 1: Datasetselectie en statistiek
 
 - **Maandag**
-    - 11:00 Kick-off project: wat ga je doen!?
-    - 11:15 Presentatie oud-student
-    - 11:30 Hoe werkt Pandas
-    - 11:45 Korte pauze
-    - 12:00 Hoe werkt statistiek
-    - 12:30 Lange pauze
-    - 13:00 Werkcollege
-        - Statistiek: oefeningen en starten met de online cursus
-        - Installatie-check Jupyter en Pandas, don't leave the room before it works!!!
-        - Starten met de Pandas-notebook, assistentie
+    - 10:00 Kick-off project: wat ga je doen!?
+    - 11:00 Verdeling datasets
+    - 11:30 Installatie en aan de slag met Pandas?
+    - 12:30 Pauze
+    - 13:00 Meten is weten: intro statistiek
 
 - **Dinsdag**
-    - Huiswerk! Statistiek t/m spreidingsmaten, dus les 1 t/m 4
+    - Huiswerk! Statistiek t/m scheefheid, dus les 1 t/m 5
     - Oefenen met de pandas-notebook (geef statistiek absoluut voorrang!)
         - Paragraaf: Dataframes
         - Paragraaf: Series
         - Paragraaf: Indexing, Selection & Masking ongeveer t/m exercise 6
 
 - **Woensdag**
-    - 10:00 <mark>Toetsje</mark> Statistiek deel 1
-        - Over: meten en schalen, tabellen, centrummaten en spreidingsmaten
-    - 11:00 Kort overzicht project
-        - Voorbeeld data inladen in Pandas
-        - Gesprek: wat is een goede dataset?
-        - Handout kwaliteitseisen
-    - 11:20 Werken aan project en Pandas
-        - Zelf dataset zoeken die interessant is
-        - Werken aan oefenopdracht Pandas, met assistentie
-        - Project-notebook beginnen
-    - vanaf 12:00 <mark>Aftekenen</mark> Pandas-werk van deze week met docent
-    - Daarna door met project-werk tot einde college
+    - 11:00 <mark>Toetsje</mark> Statistiek deel 1
+        - Over: meten en schalen, tabellen, centrummaten, spreidingsmaten en scheefheid
+    - 12:00 Inladen van de dataset
+        - Hoe zit mijn data in elkaar?
+        - Missing values
+        - ...
+    - 13:00 Onderzoeksvragen
+    - 14:00 Datakwaliteit
 
 - **Donderdag**
+    - Voorbereiden voor mini-verdediging
     - Thuis werken aan project
-    - Inladen data
     - Voorstellen bedenken onderzoeksvraag
     - Beschrijven van de kwaliteit van de dataset en de variabelen
-    - 16:00 <mark>Deadline</mark> Project-notebook Milestone 1
+    - 16:00 <mark>Deadline</mark> Project-notebook Milestone 1 + Slides
 
 - **Vrijdag**
-    - <mark>Voortgangsbespreking</mark>: groep van 5, duurt ongeveer 1 uur
-        - Je toont jouw notebook via je laptop op het scherm
+    - <mark>Mini-verdedigingen</mark>: 
         - Presenteren van dataset en karakteristieken
         - Feedback van medestudenten en van docent, next steps bepalen
 

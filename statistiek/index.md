@@ -31,4 +31,4 @@ Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je 
 
 Onderwerp: scheefheid, transformaties, correlatie en regressieanalyse
 
-Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je het voldoende uitlegt dan haal je dit toetsje. Om het vak te halen moet je het toetsje gehaald hebben. Als het nodig is krijg je een tweede kans op de volgende Woensdag.
+Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je het voldoende uitlegt dan haal je dit toetsje. Om het vak te halen moet je het toetsje gehaald hebben. Als het nodig is krijg je een tweede kans op de volgende Maandag.

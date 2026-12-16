@@ -1,4 +1,4 @@
-# Notebook en procesboek
+# Notebook en logboek
 
 > Let op! Werk voor deze opdracht door met de Notebook die je tijdens de milestones gemaakt hebt. Verwijder alleen delen die echt niet relevant zijn.
 
@@ -22,11 +22,11 @@ Controleer daarna:
 - Of je Markdown-kopjes hebt gebruik die het document overzichtelijk maken
 - Of je notebook van boven naar beneden 100% werkt en de juiste grafieken en tabellen voorschotelt
 
-Run de notebook nogmaals van bovenaf, en sla deze op inclusief resultaten (zodat alles direct zichtbaar is als wij de notebook openen).
+**Run de notebook nogmaals van bovenaf** (Kernel -> Restart Kernel and Run All Cells), en sla deze op inclusief resultaten (zodat alles direct zichtbaar is als wij de notebook openen).
 
 ## Logboek
 
-Check of je logboek ook voor de laatste dagen compleet is.
+Check of je logboek ook voor de laatste dagen compleet is. Let er goed op dat je voor elk stuk feedback, ook een verwerking hebt. 
 
 ## Inleveren
 

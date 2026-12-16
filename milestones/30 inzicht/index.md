@@ -18,16 +18,16 @@ Het kan zijn dat de dataset die je hebt gevonden precies die gegevens bevat die 
 **Opdracht 3b - 1**: Aanvullende datasets <br>
 Je kan het verhaal wat jouw data verteld onderbouwen, of juist in twijfel trekken, door deze te vergelijken met gelijksoortige data uit een andere dataset. 
 
-Zoek 2 datasets die een aanvulling kunnen zijn op je gekozen dataset. Omschrijf in 400 woorden per dataset wat de meerwaarde van de dataset is, hoe je die het best kunt combineren met je "hoofd"-dataset, of juist waarom dat niet mogelijk/wenselijk is.
+Zoek 2 datasets die een aanvulling kunnen zijn op je gekozen dataset. Omschrijf in 400 woorden per dataset wat de meerwaarde van de dataset is, hoe je die het best kunt combineren met je "hoofd"-dataset, of juist waarom dat niet mogelijk/wenselijk is. Dit mag ook een ongebruikt bestand zijn uit de originele dataset, mits je alsnog kritisch kijkt naar wat deze toevoegen.
 Let hierbij op het volgende:
-- Welke rijen on kolommen komen er overeen?
+- Welke rijen on kolommen komen overeen? Zijn ze écht hetzelfde?
 - Is er een groot verschil in datatype, bronlocatie of opnamemoment?
 - Als je deze datasets samenvoegt, ontstaan er dan veel missingvalues?
 - Kan je deze missing values weglaten, of beter invullen? (zogenaamd *imputeren*)
 - Wat is de toegevoegde waarde? <br>
 
 **Opdracht 3b - 2**: Informatie uit het vakgebied <br>
-Datasets zijn vaak gemaakt voor een bepaald vakgebied, of over een specifiek onderwerp. Hier door kan het soms zijn dat je dieper een onderwerp in moet duiken, voordat je écht begrijpt wat jouw resultaten betekenen. 
+Datasets zijn vaak gemaakt voor een bepaald vakgebied, of over een specifiek onderwerp. Soms moet je  dieper een onderwerp in moet duiken voordat je écht begrijpt wat jouw resultaten betekenen. 
 
 Zoek 3 betrouwbare bronnen die jou begrip over jouw dataset vergroten. Dit mag bijvoorbeeld in de vorm van een paper, een artikel of een andere betrouwbare bron. Geef per bron in 300 woorden wat je geleerd hebt en hoe dit helpt met het beantwoorden van jou onderzoeksvraag. 
 
