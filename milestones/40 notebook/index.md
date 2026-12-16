@@ -24,9 +24,9 @@ Controleer daarna:
 
 Run de notebook nogmaals van bovenaf, en sla deze op inclusief resultaten (zodat alles direct zichtbaar is als wij de notebook openen).
 
-## Procesboek
+## Logboek
 
-Check of je procesbook ook voor de laatste dagen compleet is.
+Check of je logboek ook voor de laatste dagen compleet is.
 
 ## Inleveren
 

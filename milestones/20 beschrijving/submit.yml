@@ -2,4 +2,5 @@ name: milestone_2
 files:
     required:
         - milestone2.ipynb
-        - procesboek.pdf
+        - logboek.pdf
+        - slides2.pptx

@@ -1,6 +1,6 @@
 # Mini-verdedigingen
 
-Elke vrijdag geef je een mini-verdediging. Hierdoor worden jullie in groepjes van +/- 6 studenten ingedeeld. Het doel van deze sessies is:
+Elke vrijdag geef je een mini-verdediging. Hiervoor worden jullie in groepjen ingedeeld, let dus goed op waar en wanneer je op vrijdag moet zijn. Het doel van deze sessies is:
 
 -	De voortgang van je project laten zien. 
 - Om te oefenen met het communiceren over data en statistiek.  
