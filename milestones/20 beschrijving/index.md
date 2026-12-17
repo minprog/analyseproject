@@ -5,6 +5,7 @@
 In de eerste week heb je vooral veel tijd besteed aan het ontdekken van je dataset. Deze week gaan we daar echt mee aan de slag. De focus ligt er dan ook op om je data te visualiseren. 
 
 Het visualiseren van data kan op eindeloos veel manieren, en is daarmee een vak apart. Als je het heel simpel wilt bekijken, heeft een plot 2 hoofddoelen:
+
 - Een plot geeft data zo duidelijk mogelijk weer
 - Een plot geeft data op een correcet manier weer
 
