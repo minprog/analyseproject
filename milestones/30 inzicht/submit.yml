@@ -2,5 +2,5 @@ name: milestone_3
 files:
     required:
         - milestone3.ipynb
-        - procesboek.pdf
+        - logboek3.pdf
         - slides3.pptx

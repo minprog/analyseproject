@@ -2,5 +2,5 @@ name: milestone_1
 files:
     required:
         - milestone1.ipynb
-        - logboek.pdf
+        - logboek1.pdf
         - slides1.pptx
