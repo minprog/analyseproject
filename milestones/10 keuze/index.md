@@ -40,9 +40,8 @@ Normaal bepaal je eerst je onderzoeksvraag en zoek je daar een geschikte dataset
 
 ### Notebook
 
-Lever je Notebook in op de submit-tab. Alles moet helemaal netjes opgemaakt zijn, inclusief de code die je hebt geschreven. Zorg ervoor dat bij elk onderdeel ook een titel staat, en zo nodig een uitleg van wat het is. 
-
-**Voordat je de Notebook invert** gebruikt je "Restart kernel and run all cells" om alle code van boven naar beneden in één keer te runnen. Check dat de juiste output gegeven wordt en geen foutmeldingen verschijnen. Gebruik **nooit** "Clear cells" om de output te verwijderen voordat je inlevert.
+>Lever je Notebook in op de submit-tab. Alles moet helemaal netjes opgemaakt zijn, inclusief de code die je hebt geschreven. Zorg ervoor dat bij elk onderdeel ook een titel staat, en zo nodig een uitleg van wat het is. 
+>**Voordat je de Notebook invert** gebruikt je "Restart kernel and run all cells" om alle code van boven naar beneden in één keer te runnen. Check dat de juiste output gegeven wordt en geen foutmeldingen verschijnen. Gebruik **nooit** "Clear cells" om de output te verwijderen voordat je inlevert.
 
 ### Presentatie
 
