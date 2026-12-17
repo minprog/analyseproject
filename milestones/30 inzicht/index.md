@@ -46,3 +46,31 @@ Je hebt met de analyse van je data nog geen "onderzoek" gedaan. Een onderzoek be
 Met een gedetailleerd beeld van de gekozen dataset kan je wel vast een *verwachting* uitspreken van welke kant je onderzoek uitgaat. Als je dan een compleet onderzoek hebt gedaan kun je evalueren of en waarom de verwachting is uitgekomen. Daarbij is het cruciaal dat een onderzoeker uitkijkt niet bevooroordeeld te raken door het voorbarig formuleren van een antwoord.
 
 **Opdracht 3c** Formuleer in minimaal 500 woorden een voorlopig antwoord op je onderzoeksvraag. Beredeneer waarom je dat denkt dat die gedachtegang gesteund wordt door aantoonbare aspecten van je data. Vul aan met grafieken waar dat een beter inzicht oplevert.
+
+
+## Inleveren
+
+### Notebook
+
+
+**uitleg wat er in de notebook moet staan**
+
+
+>Lever je Notebook in op de submit-tab. Alles moet helemaal netjes opgemaakt zijn, inclusief de code die je hebt geschreven. Zorg ervoor dat bij elk onderdeel ook een titel staat, en zo nodig een uitleg van wat het is. 
+>**Voordat je de Notebook invert** gebruikt je "Restart kernel and run all cells" om alle code van boven naar beneden in één keer te runnen. Check dat de juiste output gegeven wordt en geen foutmeldingen verschijnen. Gebruik **nooit** "Clear cells" om de output te verwijderen voordat je inlevert.
+
+### Presentatie
+
+De mini-verdedinging van de derde vrijdag is een voorproefje op de eindpresentatie. Dit is voor de oefening, maar vooral om te zien waar je nog kan verbeteren en wat voor het publiek nog onduidelijk is. 
+
+Het onderwerp van deze sessies is als volgt:
+
+### Week 3: Eerste versie; Wat is nog onduidelijk?
+- Slide 1: Onderzoeksvraag
+- Slide 2: Uitleg van de data: Wat bevat het? Zijn er kanttekeningen?  
+- Slide 3-4: Belangrijkste figuren. 
+- Slide 5: Voorlopig antwoord onderzoeksvraag
+
+## Logboek
+
+Je levert wederom je logboek in, met hierin de feedback die je op de vrijdagen ontvangen hebt en wat je met de feedback hebt gedaan / gaat doen.

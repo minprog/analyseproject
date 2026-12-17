@@ -2,46 +2,31 @@
 
 > Let op! Werk voor deze opdracht door met de Notebook die je bij de vorige milestone gemaakt hebt. Maak een nieuw kopje voor "Beschrijving van de dataset" en behandel de volgende onderdelen.
 
-## Een indruk van de vijf belangrijkste variabelen
+In de tweede week gaan we echt aan de slag met de gekozen datasets. Tijdens de werkcolleges
 
-Hoe een dataset in elkaar zit, bepaalt de waarde van de set om een vraag succesvol te kunnen beantwoorden.
+blablabla
 
-Centrummaten (mediaan, modus, gemiddelde) en spreidingsmaten (zoals standaardafwijking) helpen om een goed beeld te krijgen van je data. Grafieken zijn daarnaast belangrijk om de resultaten duidelijk te maken.
 
-Een grondige analyse van je data helpt niet alleen bij betrouwbaardere resultaten, maar ook bij het plannen van je onderzoek. Je kunt beter inschatten aan welke variabelen je extra aandacht moet besteden en of je meer data nodig hebt.
+## Inleveren
 
-**Opdracht 2a** Schrijf een tekst van minimaal 300 woorden waarin je de vijf belangrijkste variabelen van de dataset analyseert en voorbereidt voor verder onderzoek. Voor elke variabele beschrijf je het volgende:
+### Notebook
 
-- Beschrijf hoe de data eruitziet: wat valt op? zijn er bijzondere waarden (uitbijters)?
+In de tweede week ben je echt aan de slag geweest met je data, en heb je als het goed is heel veel plots gemaakt. Zorg ervoor dat deze allemaal in je notebook staan, en dat je observaties bij de juiste plot staan. 
 
-- Bepaal de centrummaten (mediaan, modus, gemiddelde) en de spreiding (standaardafwijking, variantie).
+Voor de presentatie kies je de meest interesante plots. Zet deze in hun eigen sectie in de notebook, en schrijf kort waarom je specifiek deze gekozen hebt. 
 
-- Maak, als dat mogelijk is, een grafiek om de data te visualiseren (bijvoorbeeld histogrammen of boxplots).
+>Lever je Notebook in op de submit-tab. Alles moet helemaal netjes opgemaakt zijn, inclusief de code die je hebt geschreven. Zorg ervoor dat bij elk onderdeel ook een titel staat, en zo nodig een uitleg van wat het is. 
+>**Voordat je de Notebook invert** gebruikt je "Restart kernel and run all cells" om alle code van boven naar beneden in één keer te runnen. Check dat de juiste output gegeven wordt en geen foutmeldingen verschijnen. Gebruik **nooit** "Clear cells" om de output te verwijderen voordat je inlevert.
 
-Gebruik [Seaborn](https://seaborn.pydata.org/tutorial/introduction.html#a-high-level-api-for-statistical-graphics) om de grafiek te maken in je Notebook. Je mag natuurlijk hulp vragen en opzoeken hiervoor.
+### Presentatie
 
-## Samenhang tussen variabelen
+Het onderwerp van deze sessies is als volgt:
 
-Na de analyse hierboven weet je veel over in ieder geval de belangrijkste variabelen, maar je weet weinig over de samenhang van de data, dat wil zeggen over de verbanden tussen twee of meer variabelen.
+### Week 2: Datavisualisatie; Wat is daadwerkelijk interessant, en hoe geef je dat weer?
+- Slide 1: Korte herintroductie van je dataset/onderzoeksvraag
+- Slide 2-4: Laat de meest interessante figuren zien die je deze week hebt gemaakt. Wat vertellen ze precies?
+- Slide 5: Wat heb je nog nodig om je verhaal compleet te maken?
 
-De simpelste verbanden kun je uitdrukken door middel van een lineaire formule of een polynomiaal. 
+## Logboek
 
-Ook voor de samenhang van variabelen zijn visualisaties van belang: als twee variabelen samenhangen kan je vaak met een simpele **scatterplot** zien of de samenhang lineair is of van een hogere orde.
-
-**Opdracht 2b** Schrijf een tekst van minimaal 300 woorden waarin je vijf combinaties van variabelen analyseert. Voor elke combinatie beschrijf je het volgende:
-
-- Beschrijf waarom het logisch is om de gekozen twee variabelen te combineren.
-
-- Maak een plot van de variabelen waaruit de samenhang zichtbaar wordt.
-
-- Beschrijf wat voor relatie je kunt zien in de plot (vraag hulp hierbij als nodig).
-
-## Bias in de data
-
-Een cijfermatige of een relationele analyse van een dataset zegt wat over hoe de dataset in elkaar zit. Iedereen kan dat reproduceren. Het zegt echter niets over de samenhang tussen de dataset en de onderzoeksvraag!
-
-Stel: je kunt met jouw data aantonen dat vrouwen slimmer zijn dan mannen. Mag je die conclusie dan trekken op basis van de dataset die je hebt gevonden of zit er (mogelijk) een bias in. Welke bias zou dat kunnen zijn?
-
-Een [ethische analyse](https://www.datacompetent.eu/pages/blog?p=data-ethiek-het-kompas-voor-verantwoord-gebruik-van-data) is geen objectieve weergave van de data, maar moet ook niet volledig subjectief zijn: het is jouw professionele inschatting over de relatie tussen data en onderzoek. Hoe meer ervaring je hebt, hoe beter je dit kunt inschatten.
-
-**Opdracht 2c** Schrijf een tekst van minimaal 200 woorden waarin je drie mogelijke vooroordelen uitlegt die in de data zouden kunnen zitten. Je kunt concluderen dat deze bias wél in je dataset zit, maar het kan ook zijn dat je een bias hebt gevonden die voor jouw dataset niet van toepassing lijkt te zijn. Laat zien hoe je dit weet.
+Je levert deze donderdag wederom je loboek in. Dit maal moet deze niet alleen bevatten wat je gedaan hebt afgelopen week, maar ook de feedback die je op de vorige vrijdag ontvangen, en wat je met de feedback hebt gedaan / gaat doen.

@@ -1,4 +1,4 @@
-# Milestone 1: dataset, vraagstelling, kwaliteit
+# Milestone 1: Onderzoeksvraag
 
 > Voordat je begint met uitwerken maak je in Jupyter een lege notebook. Geef deze een droge titel zoals "Analyseproject van Voornaam Achternaam". Hieronder moet je open vragen beantwoorden. Maak in je notebook kopjes en beantwoord de vragen. Als je code moet schrijven maak je een nieuwe code-cel aan op een logische plek. Zorg dat je boven de code-cel ook een kopje en een omschrijving plaatst van wat de code moet doen.
 >
@@ -36,12 +36,33 @@ Normaal bepaal je eerst je onderzoeksvraag en zoek je daar een geschikte dataset
 
 **Opdracht 1b** Geef in minimaal 250 woorden een onderzoeksvraag die met de gekozen dataset te beantwoorden is. Schets kort een onderzoek (welke data nodig, wat mist er, hoe combineren) waarmee de onderzoeksvraag te beantwoorden is. Je mag hier een beetje dromen. Wij gaan tijdens de vrijdagsessie je op het spoor zetten van een haalbare versie van jouw idee. Motiveer tot slot in 100 woorden dat de betreffende onderzoeksvraag maatschappelijk en/of wetenschappelijk relevant is (en gewoon: wat jij interessant vindt en graag wil begrijpen).
 
-## Kwaliteit
-
-De kwaliteit van een dataset bepaalt voor een groot deel de validiteit van het onderzoek dat aan de hand van die dataset wordt gedaan, de zogenaamde Data Quality Assessment (DQA). Er is geen standaarddefinitie van de kwaliteitseisen die aan data kunnen en mogen worden gesteld. Maar wij hebben [een aantal criteria gekozen](https://public.3.basecamp.com/p/rTiB1fNCmaXiSjY5NZPejwFJ) die we vanuit het vak belangrijk vinden (download).
-
-**Opdracht 1c** Behandel in minstens 500 woorden (totaal) minimaal vijf kwaliteitseisen die in de hand-out worden genoemd en beschrijf *hoe* de door jou gekozen dataset daar al dan niet aan voldoet.
-
 ## Inleveren
 
-Lever je Notebook in op de submit-tab. Alles moet helemaal netjes opgemaakt zijn, inclusief de code die je hebt geschreven. Gebruik het menu "Restart kernel and run all cells" om alle code van boven naar beneden in één keer te runnen. Check dat de juiste output gegeven wordt en geen foutmeldingen verschijnen. Gebruik **nooit** "Clear cells" om de output te verwijderen voordat je inlevert.
+### Notebook
+
+Lever je Notebook in op de submit-tab. Alles moet helemaal netjes opgemaakt zijn, inclusief de code die je hebt geschreven. Zorg ervoor dat bij elk onderdeel ook een titel staat, en zo nodig een uitleg van wat het is. 
+
+**Voordat je de Notebook invert** gebruikt je "Restart kernel and run all cells" om alle code van boven naar beneden in één keer te runnen. Check dat de juiste output gegeven wordt en geen foutmeldingen verschijnen. Gebruik **nooit** "Clear cells" om de output te verwijderen voordat je inlevert.
+
+### Presentatie
+
+Elke vrijdag geef je een mini-verdediging. Hiervoor worden jullie in groepjen ingedeeld, let dus goed op waar en wanneer je op vrijdag moet zijn. Het doel van deze sessies is:
+
+-	De voortgang van je project laten zien. 
+- Om te oefenen met het communiceren over data en statistiek.  
+-	Feedback te verzamelen van mede studenten en van de aanwezige docent. 
+
+In elk van deze sessies presenteerd iedereen, aan de hand van 5 slides, kort waar zij staan met hun project. Je hebt 4 minuten om te presenteren, gevolgd door 10 minuten voor vragen en discussie. Tijdens deze tien minuten wordt er van hewt publiek verwacht dat zij kritische vragen stellen. Deze vragen vormen vervolgens feedback waar de presentator mee verder kan. Aan het einde van elke sessie neem je nog 15 minuten de tijd om de feedback die jouw gegeven is te verwerken in je logboek. 
+
+Het onderwerp van deze sessies is als volgt:
+
+**Week 1:** Inhoud van de dataset; Waar ga je naar op zoek?
+- Slide 1: Waar gaat je dataset over
+- Slide 2-4: Wat zijn de meest interessante kolommen? Wat is de datakwaliteit?
+- Slide 5: Welke onderzoeksvraag wil jij beantwoorden met deze data?
+
+De slides voor deze presentatie lever je de dag van te voren in. 
+
+## Logboek
+
+Elke donderdag lever je jou logboek in. In de eerste week moet je enkel nog bijhouden wat je buiten de werkcolleges gedaan hebt. Vanaf week twee staat hier ook de feedback die je op de vrijdag ontvangt, en wat je met de feedback hebt gedaan / gaat doen.
