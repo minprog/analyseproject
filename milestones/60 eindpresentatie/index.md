@@ -2,7 +2,7 @@
 
 De eindpresentatie heeft dezelfde opbouw als de presentatie in week 3. Wel is het mogelijk dat je in week 4 geconstateerd hebt dat je beter kan afwijken van dit exacte schema. 
 
-### Week 3: Eerste versie; Wat is nog onduidelijk?
+**Week 3:** Eerste versie; Wat is nog onduidelijk?
 - Slide 1: Onderzoeksvraag
 - Slide 2: Uitleg van de data: Wat bevat het? Zijn er kanttekeningen?  
 - Slide 3-4: Belangrijkste figuren. 
