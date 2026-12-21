@@ -144,7 +144,64 @@ Mochten er bijzondere omstandigheden zijn dan moet je deze zeker melden, ook bij
 
 Bijeenkomsten met specifieke activiteiten zijn sowieso verplicht. Alle bijeenkomsten behalve vrijdag zijn in lokaal L0.10. Zie het rooster voor de vrijdag-lokalen.
 
-![weekschema](schema.png)
+<style>
+#maandschema { width: 100%; min-width: 52rem; border-collapse: collapse; font-size: 0.875rem; line-height: 1.35; hyphens: manual; -webkit-hyphens: manual; }
+#maandschema th, #maandschema td { border: 1px solid #000; padding: 0.5rem; vertical-align: top; color: #000; background-color: #fff; box-shadow: none; }
+#maandschema th { text-align: center; font-weight: bold; }
+#maandschema tbody tr:nth-child(odd) > * { background-color: #f4f9f8; }
+#maandschema ul { margin: 0; padding-left: 1rem; }
+#maandschema li { margin: 0; }
+#maandschema ul + strong { display: inline-block; margin-top: 0.5rem; }
+</style>
+
+<div class="table-responsive">
+<table id="maandschema">
+<thead>
+<tr>
+<th></th>
+<th scope="col">maandag<br>opstartdag</th>
+<th scope="col">dinsdag<br>thuiswerkdag</th>
+<th scope="col">woensdag<br>toetsdag</th>
+<th scope="col">donderdag<br>thuiswerkdag</th>
+<th scope="col">vrijdag<br>presentatiedag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">wk<br>1</th>
+<td><ul><li>Kick-off</li><li>Keuze datasets</li><li>Installatiesessie</li><li>Meetniveaus</li></ul></td>
+<td><ul><li>Studeren statistiek</li><li>Oefenen Pandas</li></ul></td>
+<td><ul><li>Toets statistiek 1</li><li>Onderzoeksvraag</li><li>Werken aan milestone 1</li></ul></td>
+<td><ul><li>Voorbereiden presentatie</li><li>Oefenen Pandas</li></ul><strong>16:00</strong><br>Deadline milestone 1</td>
+<td>Mini-verdediging 1</td>
+</tr>
+<tr>
+<th scope="row">wk<br>2</th>
+<td><ul><li>College datavisualisatie</li><li>Vastzetten onderzoeksvraag</li><li>Aftekenen Pandas</li></ul></td>
+<td><ul><li>Studeren statistiek</li></ul></td>
+<td><ul><li>Toets statistiek 2</li><li>Herkansing toets 1</li><li>Plotsessie</li></ul></td>
+<td><ul><li>Voorbereiden presentatie</li><li>Werken aan project</li></ul><strong>16:00</strong><br>Deadline milestone 2</td>
+<td>Mini-verdediging 2</td>
+</tr>
+<tr>
+<th scope="row">wk<br>3</th>
+<td><ul><li>College verhaal</li><li>Herkansing statistiek</li></ul></td>
+<td><ul><li>Werken aan project</li></ul></td>
+<td><ul><li>Notebook opschonen</li><li>Werken aan presentatie</li></ul></td>
+<td><ul><li>Voorbereiden presentatie</li><li>Werken aan project</li></ul><strong>16:00</strong><br>Deadline milestone 3</td>
+<td>Mini-verdediging 3</td>
+</tr>
+<tr>
+<th scope="row">wk<br>4</th>
+<td><ul><li>Werken naar eindproducten</li><li>Verwerken van feedback</li></ul></td>
+<td><ul><li>Werken aan project</li></ul></td>
+<td><ul><li>Laatste kans projectfeedback</li><li>Notebook afmaken</li></ul><strong>16:00</strong><br>Deadline notebook</td>
+<td><ul><li>Voorbereiden eindpresentatie</li></ul><strong>16:00</strong><br>Deadline slides eindpresentatie</td>
+<td>Eindpresentaties</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ## Contact en uitzonderingen
 
