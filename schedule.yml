@@ -1,21 +1,42 @@
 Welkom:
     "Lees allereerst even rustig de studiewijzer door": /syllabus
 
-Milestones:
-    "Lees allereerst even rustig de studiewijzer door": /syllabus
+Week 1:
+    "Overzicht week 1": /overzicht/week-1
+    "Lees ook de studiewijzer": /syllabus
 
-    Basis (week 1-2):
+    Basis:
         '[icon:bar-chart-line] Statistiek met Dr. Stat [Toetsjes]': /statistiek
         '[icon:table] Zelf oefenen met Pandas [Oefenen]': /pandas
-        '[icon:graph-down] Seaborn-voorbeelden': /seaborn
 
-    Project (week 1-3):
+    Project:
         '[icon:1-circle] Datasets': /datasets
         '[icon:1-circle] Het Logboek': /logboek
         '[icon:1-circle] Onderzoeksvraag [7 jan 16:00]': /milestones/keuze
+
+Week 2:
+    "Overzicht week 1": /overzicht/week-2
+
+    Basis:
+        '[icon:bar-chart-line] Statistiek met Dr. Stat [Toetsjes]': /statistiek
+        '[icon:table] Zelf oefenen met Pandas [Oefenen]': /pandas
+
+    Project:
+        '[icon:graph-down] Seaborn-voorbeelden': /seaborn
         '[icon:2-circle] Data plotten [14 jan 16:00]': /milestones/beschrijving
+
+Week 3:
+    "Overzicht week 1": /overzicht/week-3
+
+    Basis:
+        '[icon:bar-chart-line] Statistiek met Dr. Stat [Toetsjes]': /statistiek
+        '[icon:table] Zelf oefenen met Pandas [Oefenen]': /pandas
+
+    Project:
         '[icon:3-circle] Het Verhaal [21 jan 16:00]': /milestones/inzicht
 
-    Afronding (week 4):
-        '[icon:journal-code] Notebook [27 jan 16:00]': /milestones/notebook
-        '[icon:person-vcard] Eindpresentatie [28 jan 16:00]': /milestones/eindpresentatie
+Week 4:
+    "Overzicht week 1": /overzicht/week-4
+
+    '[icon:journal-code] Notebook [27 jan 16:00]': /milestones/notebook
+    '[icon:person-vcard] Eindpresentatie [28 jan 16:00]': /milestones/eindpresentatie

@@ -1,7 +1,7 @@
 # Studiewijzer Analyseproject
 
 **Periode**: maandag 4 januari 2027 -- vrijdag 29 januari 2027  
-**Eindpresentaties**: vrijdag 29 januari 2027 10:00--15:00
+**Eindpresentaties**: vrijdag 29 januari 2027 9:00--17:00
 
 Studenten doen een **individueel project** waarin zij een **dataset analyseren**, een **notebook** maken, en over hun eigen data leren te presenteren en te **verdedigen**.
 
@@ -34,9 +34,9 @@ Daarnaast kunnen docenten en assistenten tijdens alle geroosterde werkgroepen he
 
 ## Logboek
 
-Tijdens het project houdt je een logboek bij. Deze bestaat uit twee onderdelen: 
+Tijdens het project houd je een logboek bij. Deze bestaat uit twee onderdelen: 
 
-- In jouw eigen versie van het weekoverzicht houdt je per dagdeel bij wanneer je wat aan het project doet. 
+- In jouw eigen versie van het weekoverzicht houd je per dagdeel bij wanneer je wat aan het project doet. 
 - Je houdt een lijst bij van de feedback die jij ontvangt van docenten of medestudenten tijdens het project. Elk stuk feedback gaat gepaard met hoe je deze hebt verwerkt, of waarom je dat niet hebt gedaan. 
 
 Het logboek is een verplicht onderdeel van het project, en is dus deel van de beoordeling. 
@@ -145,134 +145,6 @@ Mochten er bijzondere omstandigheden zijn dan moet je deze zeker melden, ook bij
 Bijeenkomsten met specifieke activiteiten zijn sowieso verplicht. Alle bijeenkomsten behalve vrijdag zijn in lokaal L0.10. Zie het rooster voor de vrijdag-lokalen.
 
 ![weekschema](schema.png)
-
-### Week 1: Datasetselectie en statistiek
-
-- **Maandag**
-    - 10:00 Kick-off project: wat ga je doen!?
-    - 11:00 Verdeling datasets
-    - 11:30 Installatie en aan de slag met Pandas?
-    - 12:30 Pauze
-    - 13:00 Meten is weten: intro statistiek
-
-- **Dinsdag**
-    - Huiswerk! Statistiek t/m scheefheid, dus les 1 t/m 5
-    - Oefenen met de pandas-notebook (geef statistiek absoluut voorrang!)
-        - Paragraaf: Dataframes
-        - Paragraaf: Series
-        - Paragraaf: Indexing, Selection & Masking ongeveer t/m exercise 6
-
-- **Woensdag**
-    - 11:00 <mark>Toetsje</mark> Statistiek deel 1
-        - Over: meten en schalen, tabellen, centrummaten, spreidingsmaten en scheefheid
-    - 12:00 Inladen van de dataset
-        - Hoe zit mijn data in elkaar?
-        - Missing values
-        - ...
-    - 13:00 Onderzoeksvragen
-    - 14:00 Datakwaliteit
-
-- **Donderdag**
-    - Voorbereiden voor mini-verdediging
-    - Thuis werken aan project
-    - Voorstellen bedenken onderzoeksvraag
-    - Beschrijven van de kwaliteit van de dataset en de variabelen
-    - 16:00 <mark>Deadline</mark> Project-notebook Milestone 1 + Slides
-
-- **Vrijdag**
-    - <mark>Mini-verdedigingen</mark>: 
-        - Presenteren van dataset en karakteristieken
-        - Feedback van medestudenten en van docent, next steps bepalen
-
-### Week 2: Databeschrijving
-
-Voordat je deze week begint moet de Pandas-notebook t/m exercise 6 helemaal netjes en begrepen zijn. Als je deze nog niet succesvol had afgetekend kan dat alleen nog tijdens de les op maandag.
-
-- **Maandag**
-    - 13:00 Uitleg: plotjes maken in Seaborn met data van Pandas
-    - 13:00 <mark>Aftekenen</mark> van dingen die vorige week niet af waren
-    - 13:30 Werken aan Pandas-notebook
-        - Paragraaf: Operating on Dataframes
-        - Paragraaf: Map
-
-- **Dinsdag**
-    - Huiswerk! Statistiek t/m correlatie, dus les 5, 6 en 7
-    - Thuis werken aan Pandas-opdracht, zoveel mogelijk afmaken
-        - Paragraaf: Sorting values
-        - Paragraaf: Handling missing values
-        - Paragraaf: Grouping
-
-- **Woensdag**
-    - 10:00 <mark>Toetsje</mark> statistiek deel 2
-        - Over: scheefheid, transformaties en correlatie
-    - 11:00 Rondje individuele feedback op data-inzichten en project-notebook
-    - vanaf 12:00 <mark>Aftekenen</mark> Pandas-werk van deze week met docent
-    - Daarna door met project-werk tot einde college
-
-- **Donderdag**
-    - Thuis werken aan project
-    - Analyse van de variabelen, en van correlaties in de data
-    - 16:00 <mark>Deadline</mark> Project-notebook Milestone 2
-        - Op basis van ingeladen data heb je statistische beschrijvingen en visualisaties gemaakt.
-
-- **Vrijdag**:
-    - <mark>Voortgangsbespreking</mark>: groep van 5, duurt ongeveer 1 uur
-        - Presenteren van een zinvolle plot: hoe gemaakt en wat zegt het?
-        - Presenteren van variabelen en correlaties
-        - Feedback van medestudenten en van docent, next steps
-
-### Week 3: Onderzoeksvraag en Web Scraping
-
-Voordat je deze week begint moet de Pandas-notebook van begin tot eind helemaal netjes en begrepen zijn. Als je deze nog niet succesvol had afgetekend kan dat alleen nog tijdens de les op maandag.
-
-- **Maandag**
-    - 13:00 Instructie visualisaties
-        - Visualisaties maken
-        - Beantwoorden van de onderzoeksvraag
-    - 14:00 <mark>Aftekenen</mark> van dingen die vorige week niet af waren
-
-- **Dinsdag**
-    - Huiswerk! Data-analyse en visualisaties maken
-
-- **Woensdag**
-    - 10:00 <mark>Peer-feedbackronde</mark> visualisaties
-    - 10:45 Werken aan project-notebook en feedback van docenten
-
-- **Donderdag**
-    - Thuis werken aan project
-    - Zoeken van aanvullende datasets (niet per se inladen)
-    - Analyse missing values en conclusies
-    - 16:00 <mark>Deadline</mark> Project-notebook Milestone 3
-        - Vraag is nu beantwoord en uitgelegd aan de hand van verfijnde stats en visualisaties.
-
-- **Vrijdag**:
-    - <mark>Voortgangsbespreking</mark>: groep van 5, duurt ongeveer 1 uur
-        - Presenteren van analyses en conclusies
-        - Wat kan er volgende week gepresenteerd worden?
-
-### Week 4: Posters en presentaties
-
-- **Maandag**
-    - 13:00 Uitleg: posters maken bij dit vak
-    - 13:30 Werken aan posters, eerste schetsen, peer feedback
-    - 14:00 <mark>Aftekenen</mark> postervoorstel
-    - Eind van het college heb je uitgewerkte schetsen en goedkeuring van docent
-
-- **Dinsdag**
-    - Thuis werken aan de poster
-    - 15:00 <mark>Deadline</mark> poster drukklaar
-    - Wij printen de poster voor je op groot formaat, dus wees op tijd
-
-- **Woensdag**
-    - 10:00 Werken aan Pandas notebook-verslag, laatste feedback docenten
-    - 15:00 <mark>Deadline</mark> verslag ingeleverd als notebook
-
-- **Donderdag**
-    - Voorbereiding eindpresentatie: wat wil je vertellen bij de poster? Welke vragen zal de docent stellen en hoe kan je die beantwoorden? Handig om dit samen met medestudenten voor te bereiden.
-
-- **Vrijdag**
-    - 10:00 <mark>Eindpresentaties</mark>, vragen van docenten beantwoorden
-    - 12:00 Kick-out
 
 ## Contact en uitzonderingen
 
