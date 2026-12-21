@@ -142,7 +142,7 @@ Mochten er bijzondere omstandigheden zijn dan moet je deze zeker melden, ook bij
 
 ## Weekoverzicht
 
-Bijeenkomsten met specifieke activiteiten zijn sowieso verplicht. Alle bijeenkomsten behalve vrijdag zijn in lokaal L0.10. Zie het rooster voor de vrijdag-lokalen.
+Bijeenkomsten met specifieke activiteiten zijn sowieso verplicht. Alle bijeenkomsten behalve vrijdag zijn in lokaal L0.11. Zie het rooster voor de vrijdag-lokalen.
 
 <style>
 #maandschema { width: 100%; min-width: 38rem; border-collapse: collapse; font-size: 0.75rem; line-height: 1.35; hyphens: manual; -webkit-hyphens: manual; }
