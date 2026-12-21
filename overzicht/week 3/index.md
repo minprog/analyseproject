@@ -8,14 +8,14 @@ Voordat je deze week begint moet de Pandas-notebook van begin tot eind helemaal 
         - Beantwoorden van de onderzoeksvraag
     - 14:00 <mark>Aftekenen</mark> van dingen die vorige week niet af waren
 
-- **Dinsdag**
+- **Dinsdag thuiswerkdag**
     - Huiswerk! Data-analyse en visualisaties maken
 
 - **Woensdag**
     - 10:00 <mark>Peer-feedbackronde</mark> visualisaties
     - 10:45 Werken aan project-notebook en feedback van docenten
 
-- **Donderdag**
+- **Donderdag thuiswerkdag**
     - Thuis werken aan project
     - Zoeken van aanvullende datasets (niet per se inladen)
     - Analyse missing values en conclusies
@@ -23,6 +23,6 @@ Voordat je deze week begint moet de Pandas-notebook van begin tot eind helemaal 
         - Vraag is nu beantwoord en uitgelegd aan de hand van verfijnde stats en visualisaties.
 
 - **Vrijdag**:
-    - <mark>Voortgangsbespreking</mark>: groep van 5, duurt ongeveer 1 uur
+    - <mark>Verdediging verhaal</mark>:
         - Presenteren van analyses en conclusies
         - Wat kan er volgende week gepresenteerd worden?

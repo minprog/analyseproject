@@ -15,7 +15,7 @@
     - 10:00 Werken aan Pandas notebook-verslag, laatste feedback docenten
     - 15:00 <mark>Deadline</mark> verslag ingeleverd als notebook
 
-- **Donderdag**
+- **Donderdag thuiswerkdag**
     - Voorbereiding eindpresentatie: wat wil je vertellen bij de poster? Welke vragen zal de docent stellen en hoe kan je die beantwoorden? Handig om dit samen met medestudenten voor te bereiden.
 
 - **Vrijdag**

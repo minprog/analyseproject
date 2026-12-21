@@ -1,5 +1,7 @@
 # Week 2: Databeschrijving
 
+**Let op: woensdag toetsje en vrijdag presentatie**
+
 Voordat je deze week begint moet de Pandas-notebook t/m exercise 6 helemaal netjes en begrepen zijn. Als je deze nog niet succesvol had afgetekend kan dat alleen nog tijdens de les op maandag.
 
 - **Maandag**
@@ -9,28 +11,31 @@ Voordat je deze week begint moet de Pandas-notebook t/m exercise 6 helemaal netj
         - Paragraaf: Operating on Dataframes
         - Paragraaf: Map
 
-- **Dinsdag**
-    - Huiswerk! Statistiek t/m correlatie, dus les 5, 6 en 7
+- **Dinsdag thuiswerkdag**
+    - Statistiek
+        - Scheefheid
+        - Transformaties
+        - Correlatie
+        - Regressieanalyse
     - Thuis werken aan Pandas-opdracht, zoveel mogelijk afmaken
         - Paragraaf: Sorting values
         - Paragraaf: Handling missing values
         - Paragraaf: Grouping
 
 - **Woensdag**
-    - 10:00 <mark>Toetsje</mark> statistiek deel 2
-        - Over: scheefheid, transformaties en correlatie
+    - 10:00 <mark>Toetsje</mark> statistiek 2
     - 11:00 Rondje individuele feedback op data-inzichten en project-notebook
     - vanaf 12:00 <mark>Aftekenen</mark> Pandas-werk van deze week met docent
     - Daarna door met project-werk tot einde college
 
-- **Donderdag**
+- **Donderdag thuiswerkdag**
     - Thuis werken aan project
     - Analyse van de variabelen, en van correlaties in de data
     - 16:00 <mark>Deadline</mark> Project-notebook Milestone 2
         - Op basis van ingeladen data heb je statistische beschrijvingen en visualisaties gemaakt.
 
 - **Vrijdag**:
-    - <mark>Voortgangsbespreking</mark>: groep van 5, duurt ongeveer 1 uur
+    - <mark>Verdediging plots</mark>:
         - Presenteren van een zinvolle plot: hoe gemaakt en wat zegt het?
         - Presenteren van variabelen en correlaties
         - Feedback van medestudenten en van docent, next steps

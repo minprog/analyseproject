@@ -21,13 +21,13 @@ Na het volgen van de cursus van Dr. Stat verwachten we dat je deze technieken en
 
 Toets jezelf met de oefeningen.
 
-## Toets 1: Woensdag 6 Januari
+## Toets 1
 
 Onderwerp: meten, tabellen, centrummaten en spreidingsmaten 
 
 Hier krijg je vragen waarbij een antwoord moet geven én uitleg daarbij. Als je het voldoende uitlegt dan haal je dit toetsje. Om het vak te halen moet je het toetsje gehaald hebben. Als het nodig is krijg je een tweede kans op de volgende Woensdag.
 
-## Toets 2: Woensdag 13 Januari
+## Toets 2
 
 Onderwerp: scheefheid, transformaties, correlatie en regressieanalyse
 
