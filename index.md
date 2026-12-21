@@ -17,7 +17,7 @@ Studenten doen een **individueel project** waarin zij een **dataset analyseren**
 
 ## Aanwezigheid
 
-Tijdens vrijwel elk college is er een toetsje, feedback, of een voortgangsbespreking. Bijna alles is dus verplicht, en bij de paar andere colleges zonder speciale activiteit word je ook gewoon verwacht. Als je een keer ziek bent dan moet het lukken hiervoor een regeling te treffen. Je moet dan wel een mail sturen.
+Tijdens vrijwel elk college is er een toetsje, feedback, of een voortgangsbespreking. Bijna alles is dus verplicht, en bij de paar andere colleges zonder speciale activiteit word je ook gewoon verwacht. Als je ziek bent, stuur je een mail. Je krijgt dan geen punten voor de lessen die je mist, maar een gemist toetsje kun je later nog doen.
 
 ## Begeleiding
 
@@ -43,90 +43,48 @@ Het logboek is een verplicht onderdeel van het project, en is dus deel van de be
 
 ## Beoordeling
 
-Voor een voldoende eindcijfer (6) moet je aan een aantal minimumeisen voldoen. Zie de lijstjes hieronder. Daarnaast kun je op allerlei manieren "groeipunten" verdienen. In totaal kunt je dan een 9,5 halen. Met een heel bijzonder coherent project op alle fronten kan dit, naar inzicht van het docententeam, een 10 worden.
+Je begint met een 1. Daarna verdien je punten: **elke 10 punten is een heel cijfer erbij**. Er zijn 90 punten te verdienen, dus met alle punten heb je een 10.
 
-### 1. Statistiek
+| Waarvoor? | Punten |
+|---|---|
+| Toetsjes halen | 15 |
+| Meedoen in week 1, 2 en 3 | 15 |
+| Project | 60 |
 
-<div class="row">
-<div class="col">
-**Voor een voldoende eindcijfer**
+Zo reken je je cijfer uit: tel je punten op, deel door 10 en tel er 1 bij op. Met 60 punten heb je dus 6 + 1 = 7.
 
-- 2 toetsjes overtuigend gehaald
-- correcte toepassing van statistische analyses (t/m correlatie) in het project
-</div>
-<div class="col">
-**Groeipunten (tot 1 punt erbij)**
+### Wat moet je sowieso doen?
 
-- je laat statistische nuance zien in projectverslag en -uitleg (redeneren, mitsen en maren)
-- visualisaties ondersteunen in project en poster de uitleg, en andersom
-</div>
-</div>
+Je kunt het vak alleen halen als je:
 
-### 2. Pandas
+- alle drie de toetsjes hebt gehaald
+- minstens 30 van de 60 punten voor je project hebt
+- je notebook en je complete logboek hebt ingeleverd
 
-<div class="row">
-<div class="col">
-**Voor een voldoende eindcijfer**
+Daarnaast moet je eindcijfer minstens een 5,5 zijn.
 
-- opdrachten allemaal af, ingeleverd én afgetekend
-- kunnen uitleggen van de eigen Pandas-code van project
+### Toetsjes (15 punten)
 
-</div>
-<div class="col">
-**Groeipunten (tot 1 punt erbij)**
+Er zijn drie toetsjes: statistiek 1, statistiek 2 en Pandas. Elk toetsje dat je haalt levert 5 punten op. Niet gehaald? Dan doe je een herkansing, en die levert evenveel punten op.
 
-- goed leesbare en overzichtelijke code in project
-- geavanceerde Pandas-transformaties toegepast
-</div>
-</div>
+### Meedoen (15 punten)
 
-### 3. Project
+In week 1, 2 en 3 kun je elke week 5 punten verdienen:
 
-<div class="row">
-<div class="col">
-**Voor een voldoende eindcijfer**
+| Wanneer? | Wat doe je? | Punten |
+|---|---|---|
+| Maandag | Je vult tijdens de les het boekje in en laat het aftekenen | 1 |
+| Woensdag | Je vult tijdens de les het boekje in en laat het aftekenen | 1 |
+| Vrijdag | Je presenteert je project | 2 |
+| Vrijdag | Je geeft een medestudent bruikbare feedback of stelt een goede vraag | 1 |
 
-- duidelijke en zinvolle onderzoeksvraag
-- passende datasets
-- goede uitleg van beperkingen dataset in verslag
-- nette statistische analyse
-- notebook is reproduceerbaar
-- presentatie is duidelijk
+**Let op:** je krijgt de punten voor vrijdag alleen als je notebook, slides en logboek op donderdag vóór 16:00 zijn ingeleverd.
 
-</div>
-<div class="col">
-**Groeipunten (tot 1 punt erbij)**
+**Ben je er niet, dan krijg je geen punten, ook niet als je ziek bent.** Inhalen kan niet. Je hoeft je daar geen zorgen over te maken: als je een week mist, kun je het vak nog steeds goed halen.
 
-- vernieuwende of elegante onderzoeksvraag en -aanpak
-- originele inzichtelijke visualisaties
-- aantoonbaar iteratief gewerkt
-- verdiept statistisch redeneren in uitwerking
-</div>
-</div>
+### Project (60 punten)
 
-### 4. Proces
-
-<div class="row">
-<div class="col">
-**Voor een voldoende eindcijfer**
-
-- logboek compleet en geloofwaardig
-- feedbackrondes benut en aantoonbaar verwerkt
-- consequente deelname aan activiteiten
-
-</div>
-<div class="col">
-**Groeipunten (tot 0,5 punt erbij)**
-
-- expliciet uitgewerkte logboek met uitleg van iteratief werken
-- peer feedback gegeven op hoog niveau
-- sterke reflecties in het verslag
-</div>
-</div>
-
-Zoals je ziet ligt er een hoop verantwoordelijkheid bij jou om vorm te geven aan je werk in het vak. Als je redelijkerwijs de instructies volgt kom je wel een heel eind, maar zorg echt zelf dat je je leren zichtbaar maakt.
-
-Als het misgaat met een eis uit de kolom "Voor een voldoende eindcijfer" betekent dat niet dat je het vak meteen helemaal niet gaat halen. Bespreek het met je begeleider/docent en stel een oplossing voor. Hoe langer je wacht, hoe kleiner de kans dat er nog een oplossing mogelijk is.
+Je krijgt punten voor je notebook, je eindpresentatie en het beantwoorden van vragen daarover. Hoe we die punten precies verdelen, hoor je later.
 
 ## Deadlines
 
