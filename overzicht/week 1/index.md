@@ -1,6 +1,6 @@
 # Week 1: Onderzoeksvragen en statistiek
 
-**Let op: woensdag toetsje en vrijdag presentatie**
+**Let op: woensdag toetsje, donderdag deadline, vrijdag presentatie**
 
 - **Maandag**
     - 10:00 Kick-off project: wat ga je doen!?
@@ -22,7 +22,7 @@
 
 - **Woensdag**
     - 11:00 <mark>Toetsje</mark> statistiek 1
-    - 11:30 Aftekenen Pandas deel 1
+    - 11:30 <mark>Aftekenen</mark> Pandas deel 1
     - 12:00 Inladen en inspectie van de dataset
     - 13:00 Onderzoeksvragen genereren
     - 14:00 Voorbereiding presentatie
@@ -32,7 +32,7 @@
     - 16:00 <mark>Deadline</mark> Project-notebook milestone 1 + slides
 
 - **Vrijdag**
-    - <mark>Verdediging onderzoeksvraag</mark>:
+    - Verdediging onderzoeksvraag:
         - Presenteren van dataset en karakteristieken
         - Feedback van medestudenten en van docent
         - Volgende stap bepalen
