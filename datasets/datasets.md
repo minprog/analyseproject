@@ -1,5 +1,6 @@
 # Datasets
 
+De datasets worden verdeeld tijdens de eerste bijeenkomst.
 
 1. [Olympic summer games](https://www.kaggle.com/datasets/piterfm/paris-2024-olympic-summer-games?select=medallists.csv )
 2. [Steam Games](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset)

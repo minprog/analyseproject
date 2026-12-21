@@ -12,6 +12,7 @@ Voordat je deze week begint moet de Pandas-notebook van begin tot eind helemaal 
     - Huiswerk! Data-analyse en visualisaties maken
 
 - **Woensdag**
+    - 11:00 <mark>Toetsje</mark> Pandas
     - 10:00 <mark>Peer-feedbackronde</mark> visualisaties
     - 10:45 Werken aan project-notebook en feedback van docenten
 

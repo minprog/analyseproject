@@ -11,13 +11,13 @@ Week 1:
 
     Project:
         'Datasets': /datasets
-        'Het Logboek': /logboek
+        'Het logboek': /logboek
 
     Milestone 1:
         'Onderzoeksvraag [7 jan 16:00]': /milestones/keuze
 
 Week 2:
-    "Overzicht week 1": /overzicht/week-2
+    "Overzicht week 2": /overzicht/week-2
 
     Basis:
         '[icon:bar-chart-line] Statistiek met Dr. Stat [Toetsjes]': /statistiek
@@ -28,7 +28,7 @@ Week 2:
         '[icon:2-circle] Data plotten [14 jan 16:00]': /milestones/beschrijving
 
 Week 3:
-    "Overzicht week 1": /overzicht/week-3
+    "Overzicht week 3": /overzicht/week-3
 
     Basis:
         '[icon:bar-chart-line] Statistiek met Dr. Stat [Toetsjes]': /statistiek
@@ -38,7 +38,7 @@ Week 3:
         '[icon:3-circle] Het Verhaal [21 jan 16:00]': /milestones/inzicht
 
 Week 4:
-    "Overzicht week 1": /overzicht/week-4
+    "Overzicht week 4": /overzicht/week-4
 
     '[icon:journal-code] Notebook [27 jan 16:00]': /milestones/notebook
     '[icon:person-vcard] Eindpresentatie [28 jan 16:00]': /milestones/eindpresentatie
