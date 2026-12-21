@@ -10,11 +10,11 @@ Week 1:
         '[icon:table] Zelf oefenen met Pandas [Oefenen]': /pandas
 
     Project:
-        '[icon:1-circle] Datasets': /datasets
-        '[icon:1-circle] Het Logboek': /logboek
+        'Datasets': /datasets
+        'Het Logboek': /logboek
 
     Milestone 1:
-        '[icon:1-circle] Onderzoeksvraag [7 jan 16:00]': /milestones/keuze
+        'Onderzoeksvraag [7 jan 16:00]': /milestones/keuze
 
 Week 2:
     "Overzicht week 1": /overzicht/week-2
