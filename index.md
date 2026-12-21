@@ -47,9 +47,9 @@ Je begint met een 1. Daarna verdien je punten: **elke 10 punten is een heel cijf
 
 | Waarvoor? | Punten |
 |---|---|
-| Toetsjes halen | 15 |
+| Toetsjes halen | 21 |
 | Meedoen in week 1, 2 en 3 | 15 |
-| Project | 60 |
+| Project | 54 |
 
 Zo reken je je cijfer uit: tel je punten op, deel door 10 en tel er 1 bij op. Met 60 punten heb je dus 6 + 1 = 7.
 
@@ -58,14 +58,14 @@ Zo reken je je cijfer uit: tel je punten op, deel door 10 en tel er 1 bij op. Me
 Je kunt het vak alleen halen als je:
 
 - alle drie de toetsjes hebt gehaald
-- minstens 30 van de 60 punten voor je project hebt
+- minstens 24 van de 54 punten voor je project hebt
 - je notebook en je complete logboek hebt ingeleverd
 
 Daarnaast moet je eindcijfer minstens een 5,5 zijn.
 
-### Toetsjes (15 punten)
+### Toetsjes (21 punten)
 
-Er zijn drie toetsjes: statistiek 1, statistiek 2 en Pandas. Elk toetsje dat je haalt levert 5 punten op. Niet gehaald? Dan doe je een herkansing, en die levert evenveel punten op.
+Er zijn drie toetsjes: statistiek 1, statistiek 2 en Pandas. Elk toetsje dat je haalt levert 7 punten op. Niet gehaald? Dan doe je een herkansing, en die levert evenveel punten op.
 
 ### Meedoen (15 punten)
 
@@ -78,11 +78,11 @@ In week 1, 2 en 3 kun je elke week 5 punten verdienen:
 | Vrijdag | Je presenteert je project | 2 |
 | Vrijdag | Je geeft een medestudent bruikbare feedback of stelt een goede vraag | 1 |
 
-**Let op:** je krijgt de punten voor vrijdag alleen als je notebook, slides en logboek op donderdag vóór 16:00 zijn ingeleverd.
+**Let op:** je krijgt de punten voor vrijdag alleen als je notebook, slides en logboek op donderdag vóór 16:00 zijn ingeleverd, of als je vooraf met je begeleider een uitzondering hebt afgesproken (zie [Deadlines](#deadlines)).
 
 **Ben je er niet, dan krijg je geen punten, ook niet als je ziek bent.** Inhalen kan niet. Je hoeft je daar geen zorgen over te maken: als je een week mist, kun je het vak nog steeds goed halen.
 
-### Project (60 punten)
+### Project (54 punten)
 
 Je krijgt punten voor je notebook, je eindpresentatie en het beantwoorden van vragen daarover. Hoe we die punten precies verdelen, hoor je later.
 
